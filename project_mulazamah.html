@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Mulazamah - Studio Edition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              vogueBg: "#0a0a0a",
+              vogueCard: "#121212",
+              vogueGold: "#cfb53b",
+              vogueGoldHover: "#dfc75d",
+              vogueTextMuted: "#a3a3a3",
+            },
+            fontFamily: {
+              serif: ["Playfair Display", "Georgia", "serif"],
+              sans: ["Plus Jakarta Sans", "system-ui", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: #0a0a0a;
+        color: #f5f5f5;
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="antialiased selection:bg-neutral-800 selection:text-vogueGold overflow-x-hidden min-h-screen flex flex-col justify-between"
+  >
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-[#0a0a0a]/80 backdrop-blur-md border-b border-neutral-900 z-[100]">
+      <div class="max-w-6xl mx-auto px-6 md:px-8 py-5 flex justify-between items-center">
+        <div class="text-xl font-serif font-bold tracking-widest text-vogueGold">
+          <a href="/index.html">ABDULLOH.</a>
+        </div>
+        <ul class="flex gap-10 tracking-[0.2em] uppercase text-xs font-medium">
+          <li>
+            <a href="/index.html" class="text-vogueTextMuted hover:text-white transition-colors relative group py-1">
+              Kembali ke beranda ➥
+              <span
+                class="absolute bottom-0 left-0 w-0 h-[1px] bg-vogueGold group-hover:w-full transition-all duration-300"
+              ></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Header Section (Editorial Typography Layout) -->
+    <header class="relative border-b border-neutral-900 py-20 md:py-28 overflow-hidden">
+      <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+        <span class="text-[10px] tracking-[0.4em] text-vogueGold uppercase block mb-4">// ACADEMIC ARCHIVE</span>
+        <span class="text-xs tracking-[0.2em] text-vogueTextMuted uppercase block mb-2">HSI BOARDING SCHOOL</span>
+
+        <h1 class="font-serif text-4xl md:text-6xl font-bold tracking-tight text-white mb-8">
+          Project Mulazamah<span class="text-vogueGold">.</span>
+        </h1>
+
+        <div class="w-16 h-[1px] bg-neutral-800 mx-auto mb-8"></div>
+
+        <p class="text-sm md:text-base text-vogueTextMuted font-light leading-relaxed max-w-2xl mx-auto">
+          Alhamdulillah, telah selesai menyusun dan menghafal 3 mutun serta tasmi al-Qur'an selama kelas 10 di SMAIT HSI
+          Boarding School Purworejo. Proses ini tidak hanya memperdalam pemahaman saya tentang Aqidah, Fiqh & sirah
+          nabi, tetapi juga mengajarkan soal kedisiplinan diri. Semoga hasil belajar ini bisa menjadi bekal yang
+          bermanfaat untuk perjalanan saya ke depan, serta bisa menjadi inspirasi bagi teman-teman yang ingin mendalami
+          ilmu agama dengan cara yang menyenangkan dan terstruktur.
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 md:px-8 py-16 w-full flex-grow">
+      <!-- Section 1: The Core Grid -->
+      <section class="mb-20">
+        <div class="flex items-center gap-4 mb-10">
+          <h2 class="font-serif text-xl md:text-2xl tracking-wide text-white">3 Matan & Tasmi Al-Qur'an</h2>
+          <div class="flex-grow h-[1px] bg-neutral-900"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Card 01 -->
+          <div
+            class="bg-vogueCard border border-neutral-900 p-8 flex flex-col justify-between relative group hover:border-neutral-800 transition-all duration-300"
+          >
+            <div>
+              <div
+                class="font-serif text-3xl text-neutral-800 group-hover:text-vogueGold transition-colors duration-300 mb-6"
+              >
+                I
+              </div>
+              <h3 class="text-xs tracking-[0.2em] uppercase font-bold text-white mb-3">AQIDATUNA</h3>
+              <p class="text-xs text-vogueTextMuted font-light leading-relaxed">
+                Matan aqidatuna ditulis oleh Dr. Sufyan Baswedan yang berisi tentang aqidah Islam yang disusun dengan
+                metode tanya & jawab dengan bahasa yang mudah dipahami dan dihafal.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-neutral-950 flex items-center justify-between text-[10px] tracking-widest uppercase"
+            >
+              <a
+                href="https://www.youtube.com/playlist?list=PLcNb72sEBw3E"
+                target="_blank"
+                class="text-vogueGold hover:text-white transition-colors"
+              >
+                Lihat Detail ↗
+              </a>
+              <span class="w-1.5 h-1.5 rounded-full bg-vogueGold"></span>
+            </div>
+          </div>
+
+          <!-- Card 02 -->
+          <div
+            class="bg-vogueCard border border-neutral-900 p-8 flex flex-col justify-between relative group hover:border-neutral-800 transition-all duration-300"
+          >
+            <div>
+              <div
+                class="font-serif text-3xl text-neutral-800 group-hover:text-vogueGold transition-colors duration-300 mb-6"
+              >
+                II
+              </div>
+              <h3 class="text-xs tracking-[0.2em] uppercase font-bold text-white mb-3">FATHUL ALI</h3>
+              <p class="text-xs text-vogueTextMuted font-light leading-relaxed">
+                Pendalaman materi lanjutan yang diintegrasikan ke dalam kerangka akademik terstruktur untuk membangun
+                pemahaman yang komprehensif, kokoh, dan mendalam.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-neutral-950 flex items-center justify-between text-[10px] tracking-widest uppercase text-neutral-600"
+            >
+              <span>
+                <a
+                  href="https://www.youtube.com/playlist?list=PLbO_IcSD4Y1E"
+                  target="_blank"
+                  class="text-vogueGold hover:text-white transition-colors"
+                >
+                  Lihat detail ↗
+                </a>
+              </span>
+              <span class="w-1.5 h-1.5 rounded-full bg-neutral-800"></span>
+            </div>
+          </div>
+
+          <!-- Card 03 -->
+          <div
+            class="bg-vogueCard border border-neutral-900 p-8 flex flex-col justify-between relative group hover:border-neutral-800 transition-all duration-300"
+          >
+            <div>
+              <div
+                class="font-serif text-3xl text-neutral-800 group-hover:text-vogueGold transition-colors duration-300 mb-6"
+              >
+                III
+              </div>
+              <h3 class="text-xs tracking-[0.2em] uppercase font-bold text-white mb-3">NABIYYUNA</h3>
+              <p class="text-xs text-vogueTextMuted font-light leading-relaxed">
+                Matan nabiyyuna ditulis oleh Dr. Sufyan Baswedan yang berisi tentang sejarah dan perjalanan nabi
+                muhammad صَلَّى ٱللّٰهُ عَلَيْهِ وَسَلَّمَ dari kelahiran beliau hingga wafatnya, yang disusun dengan
+                metode tanya & jawab dengan bahasa yang mudah dipahami dan dihafal.
+              </p>
+            </div>
+            <div
+              class="mt-8 pt-4 border-t border-neutral-950 flex items-center justify-between text-[10px] tracking-widest uppercase text-neutral-600"
+            >
+              <span>
+                <a
+                  href="https://www.youtube.com/playlist?list=PLPd1Y7FzAjc4"
+                  target="_blank"
+                  class="text-vogueGold hover:text-white transition-colors"
+                >
+                  Lihat Detail ↗
+                </a>
+              </span>
+              <span class="w-1.5 h-1.5 rounded-full bg-neutral-800"></span>
+            </div>
+          </div>
+        </div>
+        <!-- card 4 -->
+        <div
+          class="bg-gradient-to-r from-vogueCard to-white/40 mt-7 border border-neutral-900 p-8 flex flex-col justify-between relative group hover:border-vogeuGold transition-all duration-300"
+        >
+          <div>
+            <div
+              class="font-serif text-3xl text-neutral-800 group-hover:text-vogueGold transition-colors duration-300 mb-6"
+            >
+              IV
+            </div>
+            <h3 class="text-xs tracking-[0.2em] uppercase font-bold text-white mb-3">TASMI AL-QURAN</h3>
+            <p class="text-xs text-vogueTextMuted font-light leading-relaxed">
+              Dokumentasi tasmi al-Qur'an di kelas 10
+            </p>
+          </div>
+          <div
+            class="mt-8 pt-4 border-t border-neutral-950 flex items-center justify-between text-[10px] tracking-widest uppercase text-neutral-600"
+          >
+            <span>
+              <a
+                href="https://www.youtube.com/playlist?list=PLW1FBtFox76Y"
+                target="_blank"
+                class="text-vogueGold hover:text-black transition-colors"
+              >
+                Lihat Detail ↗
+              </a>
+            </span>
+            <span class="w-1.5 h-1.5 rounded-full bg-neutral-800"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Download Vault -->
+      <section class="max-w-3xl">
+        <div class="flex items-center gap-4 mb-8">
+          <h2 class="font-serif text-xl md:text-2xl tracking-wide text-white">Download Portofolio Dokumen</h2>
+          <div class="flex-grow h-[1px] bg-neutral-900"></div>
+        </div>
+
+        <div class="divide-y divide-neutral-900 border-t border-b border-neutral-900">
+          <!-- File item 1 -->
+          <a
+            href="/files/AQIDATUNA v3.pdf"
+            download="PORTOFOLIO-AQIDATUNA.pdf"
+            class="flex items-center justify-between py-5 group transition-colors"
+          >
+            <div class="flex items-center gap-6">
+              <div
+                class="text-[10px] tracking-widest text-neutral-600 font-mono group-hover:text-vogueGold transition-colors"
+              >
+                [01]
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-neutral-200 group-hover:text-white transition-colors">AQIDATUNA</h4>
+                <p class="text-[10px] tracking-wider text-vogueTextMuted uppercase mt-0.5">PDF • 390 KB</p>
+              </div>
+            </div>
+            <div class="text-neutral-600 group-hover:text-vogueGold transition-colors pr-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                />
+              </svg>
+            </div>
+          </a>
+
+          <!-- File item 2 -->
+          <a
+            href="/files/FATHUL ALI v2.pdf"
+            download="PORTOFOLIO-FATHUL ALI.pdf"
+            class="flex items-center justify-between py-5 group transition-colors"
+          >
+            <div class="flex items-center gap-6">
+              <div
+                class="text-[10px] tracking-widest text-neutral-600 font-mono group-hover:text-vogueGold transition-colors"
+              >
+                [02]
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-neutral-200 group-hover:text-white transition-colors">
+                  PORTOFOLIO FATHUL ALI
+                </h4>
+                <p class="text-[10px] tracking-wider text-vogueTextMuted uppercase mt-0.5">PDF • 310 KB</p>
+              </div>
+            </div>
+            <div class="text-neutral-600 group-hover:text-vogueGold transition-colors pr-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                />
+              </svg>
+            </div>
+          </a>
+
+          <!-- File item 3 -->
+          <a
+            href="/files/NABIYYUNA V2.pdf"
+            download="PORTOFOLIO-NABIYYUNA.pdf"
+            class="flex items-center justify-between py-5 group transition-colors"
+          >
+            <div class="flex items-center gap-6">
+              <div
+                class="text-[10px] tracking-widest text-neutral-600 font-mono group-hover:text-vogueGold transition-colors"
+              >
+                [03]
+              </div>
+              <div>
+                <h4 class="text-sm font-medium text-neutral-200 group-hover:text-white transition-colors">
+                  PORTOFOLIO NABIYYUNA
+                </h4>
+                <p class="text-[10px] tracking-wider text-vogueTextMuted uppercase mt-0.5">PDF • 401 KB</p>
+              </div>
+            </div>
+            <div class="text-neutral-600 group-hover:text-vogueGold transition-colors pr-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                />
+              </svg>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+      class="bg-black py-8 border-t border-neutral-950 text-center text-[10px] tracking-[0.2em] text-neutral-600 uppercase"
+    >
+      <div>© 2026 Abdulloh. Studio Dispatch.</div>
+    </footer>
+  </body>
+</html>

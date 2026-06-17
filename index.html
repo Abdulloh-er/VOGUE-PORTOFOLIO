@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdulloh — Portfolio</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/A.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/A.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/A.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              vogueBg: "#050505" /* Hitam super pekat */,
+              vogueCard: "#0f0f0f" /* Hitam kontras medium */,
+              vogueGold: "#d4af37" /* Emas premium */,
+              vogueWhite: "#ffffff" /* Putih murni */,
+              vogueTextMuted: "#888888" /* Abu-abu teks tipis */,
+            },
+            fontFamily: {
+              editorial: ["Playfair Display", "Georgia", "serif"],
+              monoSpace: ["Courier New", "Courier", "monospace"],
+              sansCore: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <!-- Premium Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+    <style>
+      body {
+        font-family: "Plus Jakarta Sans", sans-serif;
+        background-color: #050505;
+        color: #ffffff;
+      }
+      /* Custom elegant cursor tracking line for immersive view */
+      .deco-line {
+        position: relative;
+      }
+      .deco-line::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 1px;
+        background: linear-gradient(90deg, #d4af37 0%, transparent 100%);
+      }
+    </style>
+  </head>
+  <body class="antialiased selection:bg-vogueGold selection:text-black overflow-x-hidden">
+    <!-- Header / Top Bar (Asymmetric Minimalist) -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-vogueBg/70 backdrop-blur-md border-b border-white/5">
+      <div class="max-w-7xl mx-auto px-6 h-24 flex justify-between items-center">
+        <div>
+          <a
+            href="#home"
+            class="font-editorial text-2xl font-bold tracking-tighter text-white hover:text-vogueGold transition-colors"
+          >
+            A<span class="text-vogueGold">.</span>ER
+          </a>
+        </div>
+
+        <!-- Navigation Link Grid Pattern -->
+        <nav
+          class="hidden md:flex items-center gap-12 text-[11px] font-medium tracking-[0.25em] uppercase text-vogueTextMuted"
+        >
+          <a href="#about" class="hover:text-vogueWhite transition-colors relative group py-2">
+            TENTANG
+            <span
+              class="absolute bottom-0 left-0 w-0 h-[1px] bg-vogueGold group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a href="#interests" class="hover:text-vogueWhite transition-colors relative group py-2">
+            MINAT
+            <span
+              class="absolute bottom-0 left-0 w-0 h-[1px] bg-vogueGold group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a href="#projects" class="hover:text-vogueWhite transition-colors relative group py-2">
+            PROYEK
+            <span
+              class="absolute bottom-0 left-0 w-0 h-[1px] bg-vogueGold group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a href="#contact" class="hover:text-vogueWhite transition-colors relative group py-2">
+            KONTAK
+            <span
+              class="absolute bottom-0 left-0 w-0 h-[1px] bg-vogueGold group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+        </nav>
+
+        <div class="text-[10px] tracking-[0.3em] text-vogueGold border border-vogueGold/30 px-3 py-1.5 hidden sm:block">
+          STUDENT // PROGRAMMER AMATIR
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-24 border-b border-white/5 relative overflow-hidden">
+      <!-- Background Abstract Elements (Simulated Editorial Grid Lines) -->
+      <div class="absolute inset-y-0 left-1/4 w-[1px] bg-white/[0.02] hidden lg:block"></div>
+      <div class="absolute inset-y-0 left-2/4 w-[1px] bg-white/[0.02] hidden lg:block"></div>
+      <div class="absolute inset-y-0 left-3/4 w-[1px] bg-white/[0.02] hidden lg:block"></div>
+
+      <div class="max-w-7xl mx-auto px-6 w-full py-12 relative z-10">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8">
+            <h1
+              class="font-editorial text-5xl md:text-7xl lg:text-8xl font-normal leading-[1.05] tracking-tight mb-6 text-white"
+            >
+              Hii world <br />
+              I'm <span class="font-light italic text-vogueGold">Abdulloh.</span>
+            </h1>
+
+            <p class="text-vogueTextMuted text-base md:text-lg max-w-xl font-light leading-relaxed mb-12">
+              Siswa Kelas 10 dari <span class="text-white font-medium">SMAIT HSI Boarding School</span>. Merajut
+              baris-baris skrip pemrograman amatir menjadi fungsionalitas visual yang bersih dan interaktif.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="#projects"
+                class="px-8 py-4 bg-vogueWhite text-black text-xs font-semibold tracking-[0.2em] uppercase text-center hover:bg-vogueGold hover:text-black transition-all duration-300"
+              >
+                Eksplorasi Karya ↓
+              </a>
+              <a
+                href="#contact"
+                class="px-8 py-4 bg-transparent border border-white/20 text-vogueWhite text-xs font-semibold tracking-[0.2em] uppercase text-center hover:border-vogueGold hover:text-vogueGold transition-all duration-300"
+              >
+                Kirim Pesan
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="lg:col-span-4 mt-12 lg:mt-0 border-t lg:border-t-0 lg:border-l border-white/10 pt-8 lg:pt-0 lg:pl-12"
+          >
+            <div class="font-monoSpace text-[11px] text-vogueTextMuted space-y-4">
+              <div><span class="text-vogueGold">[01]</span> EDUCATIONAL LEVEL/JENJANG: HIGH SCHOOL/SMA</div>
+              <div><span class="text-vogueGold">[02]</span> BASE: PURWOREJO, INDONESIA</div>
+              <div><span class="text-vogueGold">[03]</span> FOCUS: BACKEND LOGIC & FRONT END</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section (Asymmetric Editorial Layout) -->
+    <section id="about" class="py-32 bg-white text-black relative z-20">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-16 items-start">
+          <!-- Sticky Left Header -->
+          <div class="lg:col-span-4 lg:sticky lg:top-36">
+            <span class="text-[11px] tracking-[0.4em] text-neutral-400 font-semibold block mb-2">01 / BIOGRAPHY</span>
+            <h2 class="font-editorial text-4xl md:text-5xl font-bold tracking-tight mb-6">Tentang <br />Saya.</h2>
+            <div class="w-12 h-[2px] bg-vogueGold"></div>
+          </div>
+
+          <!-- Right Content & Portrait Frame -->
+          <div class="lg:col-span-8 grid md:grid-cols-12 gap-12">
+            <div class="md:col-span-5">
+              <div class="relative bg-neutral-100 p-3 border border-neutral-200">
+                <div class="overflow-hidden aspect-[3/4]">
+                  <img
+                    src="/images/fotosaya.jpg"
+                    alt="Abdulloh Profile"
+                    class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 hover:scale-105"
+                  />
+                </div>
+                <div class="mt-4 text-center">
+                  <span class="font-editorial text-sm italic font-semibold text-neutral-800">Abdulloh</span>
+                  <p class="text-[9px] text-neutral-400 tracking-[0.2em] uppercase mt-1">PELAJAR & PROGRAMMER AMATIR</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="md:col-span-7 flex flex-col justify-center">
+              <h3 class="font-editorial text-xl md:text-2xl font-normal text-neutral-900 leading-relaxed italic mb-6">
+                "Saya tidak mengejar angka tertinggi di kertas ujian, tetapi saya mengejar pemahaman mendalam tentang
+                bagaimana teknologi bekerja dan bagaimana saya bisa menciptakan sesuatu yang bermakna dengan itu."
+              </h3>
+              <p class="text-neutral-600 text-sm md:text-base font-light leading-relaxed space-y-4">
+                Halo! Saya Abdulloh, seorang siswa kelas 10 di SMAIT HSI Boarding School. Saya memiliki minat yang besar
+                dalam dunia programming dan teknologi. Selain itu, saya juga sangat menyukai gaming sebagai hiburan
+                utama saya.
+                <br /><br />
+                Saya percaya bahwa dengan belajar coding, saya dapat menciptakan sesuatu yang bermanfaat dan
+                menyenangkan. Saya selalu bersemangat untuk mengeksplorasi hal-hal baru dan terus mengembangkan
+                keterampilan saya di bidang teknologi secara berkelanjutan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interests Section (Split Typography Blocks) -->
+    <section id="interests" class="py-32 border-b border-white/5 bg-vogueBg">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="mb-20 border-b border-white/5 pb-8 flex flex-col md:flex-row justify-between items-baseline gap-4">
+          <div>
+            <span class="text-[11px] tracking-[0.4em] text-vogueTextMuted block mb-2">02 / INTERACTION</span>
+            <h2 class="font-editorial text-4xl md:text-5xl font-bold tracking-tight">Minat & Fondasi</h2>
+          </div>
+          <div class="text-vogueGold font-monoSpace text-xs uppercase tracking-widest">// Apa yang Saya Kejar</div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12">
+          <!-- Card 1 -->
+          <div
+            class="group p-8 md:p-12 bg-vogueCard border border-white/5 hover:border-vogueGold/40 transition-all duration-500 flex flex-col justify-between min-h-[300px]"
+          >
+            <div>
+              <div class="font-monoSpace text-xs text-vogueGold mb-6">// LOGIC DEV</div>
+              <h3 class="font-editorial text-2xl text-white mb-4 group-hover:text-vogueGold transition-colors">
+                Coding & Programming
+              </h3>
+              <p class="text-vogueTextMuted text-sm font-light leading-relaxed">
+                Passionate dalam menciptakan solusi melalui code. Suka belajar bahasa pemrograman baru dan best
+                practices guna memecahkan masalah komputasi secara elegan.
+              </p>
+            </div>
+            <div
+              class="text-white/20 group-hover:text-vogueGold/40 font-editorial text-5xl font-bold text-right transition-colors select-none"
+            >
+              01
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div
+            class="group p-8 md:p-12 bg-vogueCard border border-white/5 hover:border-vogueGold/40 transition-all duration-500 flex flex-col justify-between min-h-[300px]"
+          >
+            <div>
+              <div class="font-monoSpace text-xs text-vogueGold mb-6">// FRAMEWORK ART</div>
+              <h3 class="font-editorial text-2xl text-white mb-4 group-hover:text-vogueGold transition-colors">
+                Minimalist Design
+              </h3>
+              <p class="text-vogueTextMuted text-sm font-light leading-relaxed">
+                Percaya pada kekuatan simplicity dan clarity. Lebih suka desain yang elegan, fungsional, berstruktur
+                bersih daripada tata letak kosmetik yang berlebihan.
+              </p>
+            </div>
+            <div
+              class="text-white/20 group-hover:text-vogueGold/40 font-editorial text-5xl font-bold text-right transition-colors select-none"
+            >
+              02
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (Premium Minimalist Showcase) -->
+    <section id="projects" class="py-32 bg-vogueWhite text-black">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="mb-20 border-b border-neutral-200 pb-8">
+          <span class="text-[11px] tracking-[0.4em] text-neutral-400 font-semibold block mb-2"
+            >03 / SELECTED WORKS</span
+          >
+          <h2 class="font-editorial text-4xl md:text-5xl font-bold tracking-tight">Katalog Proyek</h2>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+          <!-- Item Projek 1 -->
+          <div
+            class="flex flex-col justify-between bg-neutral-50 border border-neutral-200 hover:border-black p-6 md:p-8 h-[540px] transition-all duration-500 group"
+          >
+            <div>
+              <div class="overflow-hidden aspect-video bg-neutral-200 border border-neutral-300 mb-6">
+                <img
+                  src="/images/foto3org.jpg"
+                  alt="Project Bahasa Arab"
+                  class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                />
+              </div>
+              <span class="text-[10px] font-monoSpace text-neutral-400 tracking-wider uppercase block mb-2"
+                >// PLAYLIST EXPEDITION</span
+              >
+              <h3
+                class="font-editorial text-lg font-bold tracking-tight mb-4 text-neutral-900 group-hover:text-vogueGold transition-colors"
+              >
+                PROJECT BAHASA ARAB
+              </h3>
+              <p class="text-neutral-600 text-xs font-light leading-relaxed line-clamp-6">
+                Project berbahasa arab yang saya buat semasa kelas 10 di SMAIT HSI Boarding School purworejo, project
+                ini dibuat untuk memenuhi tugas bahasa arab yang diberikan oleh guru bahasa arab saya. Project ini
+                berisi tentang Film pendek ber-bahasa arab, tafsir al-quran dengan bahasa arab, Vlog dalam bahasa arab
+                dll.
+              </p>
+            </div>
+            <div class="pt-6 border-t border-neutral-200">
+              <a
+                href="https://www.youtube.com/playlist?list=PLNblIIxOmXRY"
+                target="_blank"
+                class="inline-flex items-center text-xs font-bold tracking-widest uppercase text-black hover:tracking-[0.2em] transition-all duration-300"
+              >
+                OPEN WORK <i class="fa fa-arrow-right ml-2 text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Item Projek 2 -->
+          <div
+            class="flex flex-col justify-between bg-neutral-50 border border-neutral-200 hover:border-black p-6 md:p-8 h-[540px] transition-all duration-500 group"
+          >
+            <div>
+              <div class="overflow-hidden aspect-video bg-neutral-200 border border-neutral-300 mb-6">
+                <img
+                  src="/images/dauroh kitab.jpg"
+                  alt="Project Mulazamah"
+                  class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                />
+              </div>
+              <span class="text-[10px] font-monoSpace text-neutral-400 tracking-wider uppercase block mb-2"
+                >// INTERNAL DOCUMENT</span
+              >
+              <h3
+                class="font-editorial text-lg font-bold tracking-tight mb-4 text-neutral-900 group-hover:text-vogueGold transition-colors"
+              >
+                PROJECT MULAZAMAH
+              </h3>
+              <p class="text-neutral-600 text-xs font-light leading-relaxed">
+                Dokumentasi esensial proses penghafalan 3 mutun matang & ujian tasmi hafalan al-quran komprehensif yang
+                dilalui semasa menempuh jenjang pendidikan kelas 10 di SMAIT HSI Boarding School purworejo.
+              </p>
+            </div>
+            <div class="pt-6 border-t border-neutral-200">
+              <a
+                href="/project_mulazamah.html"
+                class="inline-flex items-center text-xs font-bold tracking-widest uppercase text-black hover:tracking-[0.2em] transition-all duration-300"
+              >
+                VIEW DOCUMENT <i class="fa fa-arrow-right ml-2 text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Item Projek 3 -->
+          <div
+            class="flex flex-col justify-between bg-neutral-950 border border-neutral-800 p-6 md:p-8 h-[540px] transition-all duration-500 group"
+          >
+            <div>
+              <div class="aspect-video bg-neutral-900 border border-neutral-800 mb-6 flex items-center justify-center">
+                <img
+                  src="/images/it.jpg"
+                  alt="Project IT"
+                  class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                />
+              </div>
+              <span class="text-[10px] font-monoSpace text-vogueGold tracking-wider uppercase block mb-2"
+                >// FUTURE INTERACTION</span
+              >
+              <h3 class="font-editorial text-lg font-bold tracking-tight mb-4 text-white">PROJECT IT</h3>
+              <p class="text-neutral-400 text-xs font-light leading-relaxed">
+                Ini adalah project pembuatan management sederhana unutuk sebuah perpustakaan yang saya buat dengan
+                menggunakan bahasa pemrograman python dan framework django, project ini saya buat untuk memenuhi tugas
+                sekolah saya di mata pelajaran informatika, project ini berisi tentang pembuatan database untuk
+                menyimpan data buku, data anggota, data peminjaman dll.
+              </p>
+            </div>
+            <div class="pt-6 border-t border-neutral-800">
+              <a
+                href="https://adul1990.pythonanywhere.com/"
+                target="_blank"
+                class="inline-flex items-center text-xs font-bold tracking-widest uppercase text-neutral-400 hover:tracking-[0.2em] transition-all duration-300"
+              >
+                open website <i class="fa fa-arrow-right ml-2 text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack Matrix Section -->
+    <section class="py-32 border-t border-white/5 bg-[#080808]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-4">
+            <span class="text-[11px] tracking-[0.4em] text-vogueTextMuted block mb-2">04 / ARCHITECTURE</span>
+            <h2 class="font-editorial text-3xl md:text-4xl font-bold text-white mb-4">Kemampuan <br />Teknis</h2>
+            <p class="text-vogueTextMuted font-light text-xs md:text-sm leading-relaxed max-w-xs">
+              Kombinasi bahasa pemrograman, alat pengembangan desain, dan pembawaan komunikasi tim kolaboratif.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 space-y-8">
+            <!-- Row 1 -->
+            <div
+              class="p-6 bg-vogueCard border border-white/5 flex flex-col md:flex-row md:items-center justify-between gap-4"
+            >
+              <span class="font-monoSpace text-xs text-vogueGold">// Core Back-End</span>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >Python</span
+                >
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >Django</span
+                >
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >SQL / Database</span
+                >
+              </div>
+            </div>
+            <!-- Row 2 -->
+            <div
+              class="p-6 bg-vogueCard border border-white/5 flex flex-col md:flex-row md:items-center justify-between gap-4"
+            >
+              <span class="font-monoSpace text-xs text-vogueGold">// Front-End Stack</span>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >Figma</span
+                >
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >HTML & CSS</span
+                >
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="px-3 py-1 bg-black text-neutral-300 text-[11px] tracking-widest uppercase border border-white/10"
+                  >Bootstrap</span
+                >
+              </div>
+            </div>
+            <!-- Row 3 -->
+            <div
+              class="p-6 bg-vogueCard border border-white/5 flex flex-col md:flex-row md:items-center justify-between gap-4"
+            >
+              <span class="font-monoSpace text-xs text-vogueGold">// Execution Method</span>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 bg-vogueBg text-vogueGold text-[11px] tracking-widest uppercase border border-vogueGold/20"
+                  >Kerja Tim</span
+                >
+                <span
+                  class="px-3 py-1 bg-vogueBg text-vogueGold text-[11px] tracking-widest uppercase border border-vogueGold/20"
+                  >Slicing Web</span
+                >
+                <span
+                  class="px-3 py-1 bg-vogueBg text-vogueGold text-[11px] tracking-widest uppercase border border-vogueGold/20"
+                  >Problem Solving</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Grid (Clean Panel Layout) -->
+    <section id="contact" class="py-32 bg-white text-black">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-xl mb-16">
+          <span class="text-[11px] tracking-[0.4em] text-neutral-400 font-semibold block mb-2">05 / INTERFACING</span>
+          <h2 class="font-editorial text-4xl md:text-5xl font-bold tracking-tight">Koneksi Langsung.</h2>
+          <p class="text-neutral-500 text-sm mt-4 font-light italic font-editorial">
+            Berikut merupakan beberapa kanal media sosial resmi saya yang dapat diakses:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <a
+            href="/email.html"
+            class="p-8 border border-neutral-200 bg-neutral-50 hover:bg-black hover:text-white hover:border-black transition-all duration-500 group flex justify-between items-center"
+          >
+            <div class="flex items-center gap-4">
+              <span class="text-xl group-hover:text-vogueGold"><b>🖂</b></span>
+              <span class="text-xs font-bold tracking-[0.15em] uppercase">Email Connection</span>
+            </div>
+            <span class="text-xs text-neutral-300 group-hover:text-vogueGold">↗</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/b_dullsc/"
+            target="_blank"
+            class="p-8 border border-neutral-200 bg-neutral-50 hover:bg-black hover:text-white hover:border-black transition-all duration-500 group flex justify-between items-center"
+          >
+            <div class="flex items-center gap-4">
+              <span class="text-xl group-hover:text-vogueGold"><i class="fa fa-instagram"></i></span>
+              <span class="text-xs font-bold tracking-[0.15em] uppercase">Instagram</span>
+            </div>
+            <span class="text-xs text-neutral-300 group-hover:text-vogueGold">↗</span>
+          </a>
+
+          <a
+            href="https://wa.me/62895402649662"
+            target="_blank"
+            class="p-8 border border-neutral-200 bg-neutral-50 hover:bg-black hover:text-white hover:border-black transition-all duration-500 group flex justify-between items-center"
+          >
+            <div class="flex items-center gap-4">
+              <span class="text-xl group-hover:text-vogueGold"><i class="fa fa-whatsapp"></i></span>
+              <span class="text-xs font-bold tracking-[0.15em] uppercase">WhatsApp Chat</span>
+            </div>
+            <span class="text-xs text-neutral-300 group-hover:text-vogueGold">↗</span>
+          </a>
+
+          <a
+            href="https://github.com/Abdulloh-er"
+            target="_blank"
+            class="p-8 border border-neutral-200 bg-neutral-50 hover:bg-black hover:text-white hover:border-black transition-all duration-500 group flex justify-between items-center"
+          >
+            <div class="flex items-center gap-4">
+              <span class="text-xl group-hover:text-vogueGold"><i class="fa fa-github"></i></span>
+              <span class="text-xs font-bold tracking-[0.15em] uppercase">GitHub Code Base</span>
+            </div>
+            <span class="text-xs text-neutral-300 group-hover:text-vogueGold">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Structural High-End Footer -->
+    <footer class="bg-black text-white border-t border-white/5 py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-12 border-b border-white/5 pb-16">
+          <div class="md:col-span-4">
+            <h3 class="font-editorial text-2xl font-bold tracking-tight text-vogueGold mb-4">ABDULLOH.</h3>
+            <p class="text-vogueTextMuted text-xs font-light leading-relaxed max-w-sm">
+              Siswa aktif jenjang SMAIT HSI Boarding School berkompetensi adaptif terhadap ilmu rekayasa teknologi
+              informasi digital secara global.
+            </p>
+          </div>
+
+          <!-- Dataset Block 1 -->
+          <div class="md:col-span-3">
+            <h4 class="text-[10px] tracking-[0.25em] uppercase font-bold text-vogueGold mb-4">// DOMISILI</h4>
+            <ul class="space-y-2 text-vogueTextMuted text-xs font-light font-monoSpace">
+              <li>Nama Paspor: Abdulloh</li>
+              <li>Jenjang Pendidikan: SMA</li>
+              <li>Asal: Tangerang Selatan</li>
+            </ul>
+          </div>
+
+          <!-- Dataset Block 2 -->
+          <div class="md:col-span-3">
+            <h4 class="text-[10px] tracking-[0.25em] uppercase font-bold text-vogueGold mb-4">// INFORMASI PRIBADI</h4>
+            <ul class="space-y-2 text-vogueTextMuted text-xs font-light font-monoSpace">
+              <li>Kelahiran: 10 Oktober 2009</li>
+              <li>Status: Pelajar</li>
+            </ul>
+          </div>
+
+          <!-- Quick Navigation Block -->
+          <div class="md:col-span-2">
+            <h4 class="text-[10px] tracking-[0.25em] uppercase font-bold text-vogueGold mb-4">
+              // TERHUBUNG DENGAN SAYA
+            </h4>
+            <ul class="space-y-2 text-vogueTextMuted text-xs font-light font-monoSpace">
+              <li>🖂 Email</li>
+              <li><i class="fa fa-whatsapp"></i> WhatsApp</li>
+              <li><i class="fa fa-linkedin"></i> LinkedIn</li>
+              <li><i class="fa fa-github"></i> GitHub</li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] tracking-[0.3em] text-vogueTextMuted uppercase"
+        >
+          <p>© 2026 Abdulloh. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a href="#about" class="hover:text-vogueGold transition-colors">BIO</a>
+            <a href="#projects" class="hover:text-vogueGold transition-colors">PROJEK</a>
+            <a href="#contact" class="hover:text-vogueGold transition-colors">LINK</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Pemanggilan File Javascript Asli Anda -->
+    <script src="script.js"></script>
+  </body>
+</html>
